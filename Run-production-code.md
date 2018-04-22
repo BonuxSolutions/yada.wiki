@@ -1,6 +1,6 @@
-First build docker image of application with "prod" spring profile active:
+**First build docker image of application with "prod" spring profile active:**
 * ./gradlew clean build docker -Pspring.profiles.active=prod
 
-Run docker:
+**Run docker:**
 * docker-compose -f production.yml up
 
