@@ -2,5 +2,5 @@
 * ./gradlew clean build docker -Pspring.profiles.active=prod
 
 **Run docker:**
-* docker-compose -f production.yml up
+* docker-compose -f ./src/infra/production.yml up
 
